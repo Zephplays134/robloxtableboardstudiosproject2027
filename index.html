@@ -5,9 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Project 2027 — Roblox Tableboard Studios</title>
 <meta name="description" content="Project 2027: the next voyage from Roblox Tableboard Studios, developers of Cruise Ship Simulator and Project 2026. Teasers and updates land here first.">
+<meta name="theme-color" content="#04121f">
+<meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
-<body>
+<body id="top">
+
+<a class="skip-link" href="#main">Skip to content</a>
 
 <div class="ocean" aria-hidden="true">
   <div class="wave wave1"></div>
@@ -15,78 +20,152 @@
   <div class="wave wave3"></div>
 </div>
 
-<header>
-  <div class="brand">⚓ TABLEBOARD STUDIOS</div>
-  <nav>
+<header class="site-header">
+  <a class="brand" href="#top">⚓ TABLEBOARD STUDIOS</a>
+  <nav aria-label="Primary">
     <a href="#story">Story</a>
     <a href="#teaser">Teaser</a>
     <a href="#updates">Updates</a>
     <a href="#status">Status</a>
+    <a href="#roadmap">Roadmap</a>
     <a href="#projects">Projects</a>
   </nav>
 </header>
 
-<main>
+<main id="main">
 
-  <section class="hero reveal">
-    <p class="kicker">ROBLOX TABLEBOARD STUDIOS · DEVELOPERS OF CRUISE SHIP SIMULATOR</p>
-    <h1>PROJECT <span class="gold">2027</span></h1>
-    <p class="sub">The next voyage is being built. The fleet that carried Cruise Ship Simulator and Project 2026 is heading somewhere new.</p>
+  <section class="hero reveal" aria-labelledby="hero-title">
+    <p class="kicker"><span class="status-dot" aria-hidden="true"></span> IN DEVELOPMENT · NO RELEASE DATE</p>
+    <h1 id="hero-title">PROJECT <span class="gold">2027</span></h1>
+    <p class="sub">The next voyage is being built. The fleet behind Cruise Ship Simulator and Project 2026 is heading somewhere new.</p>
     <div class="cta">
       <a class="btn primary" href="#teaser">See the teaser</a>
-      <a class="btn" href="https://github.com/Zephplays134/tableboard-ai">Chat with tableboard-ai</a>
+      <a class="btn" href="#updates">Latest updates</a>
+      <a class="btn ghost" href="https://github.com/Zephplays134/tableboard-ai">Chat with tableboard-ai</a>
     </div>
+    <p class="hero-note">Teasers and development news land on this page first.</p>
   </section>
 
-  <section id="story" class="panel reveal">
-    <h2>The story so far</h2>
+  <section id="story" class="panel reveal" aria-labelledby="story-title">
+    <div class="section-head">
+      <h2 id="story-title">The story so far</h2>
+      <p>Three projects. One voyage.</p>
+    </div>
     <div class="timeline">
-      <div class="stop">
-        <div class="dot done"></div>
+      <article class="stop">
+        <div class="dot done" aria-hidden="true"></div>
+        <p class="step-label">THE BEGINNING</p>
         <h3>Cruise Ship Simulator</h3>
         <p>The voyage that started it all. Build your ship, sail, and run the decks.</p>
-      </div>
-      <div class="stop">
-        <div class="dot done"></div>
+      </article>
+      <article class="stop">
+        <div class="dot done" aria-hidden="true"></div>
+        <p class="step-label">THE NEXT STEP</p>
         <h3>Project 2026</h3>
         <p>The Spirit class, Safety Systems and alarms. A full step up in scale.</p>
-      </div>
-      <div class="stop">
-        <div class="dot now"></div>
+      </article>
+      <article class="stop current">
+        <div class="dot now" aria-hidden="true"></div>
+        <p class="step-label">HAPPENING NOW</p>
         <h3>Project 2027</h3>
         <p>Currently in development. Teasers and updates surface here first.</p>
-      </div>
+      </article>
     </div>
   </section>
 
-  <section id="teaser" class="panel reveal">
-    <h2>Teaser</h2>
-    <img class="teaser-img" src="teaser.png" alt="Project 2027 teaser art: a cruise ship at dusk with the words Project 2027, Tableboard Studios">
+  <section id="teaser" class="panel reveal" aria-labelledby="teaser-title">
+    <div class="section-head">
+      <h2 id="teaser-title">Teaser</h2>
+      <p>First look</p>
+    </div>
+    <figure>
+      <img class="teaser-img" src="teaser.png" alt="Project 2027 teaser art: a cruise ship at dusk with the words Project 2027, Tableboard Studios" loading="lazy" decoding="async">
+      <figcaption>Project 2027 · Tableboard Studios</figcaption>
+    </figure>
   </section>
 
-  <section id="updates" class="panel reveal">
-    <h2>Latest updates</h2>
-    <div id="updates-list" class="updates"><p class="muted">Loading updates…</p></div>
+  <section id="updates" class="panel reveal" aria-labelledby="updates-title">
+    <div class="section-head">
+      <h2 id="updates-title">Latest updates</h2>
+      <p>Newest first · straight from the repo</p>
+    </div>
+    <div id="updates-list" class="updates" aria-live="polite"><p class="muted">Loading updates…</p></div>
   </section>
 
-  <section id="status" class="panel reveal">
-    <h2>Status</h2>
+  <section id="status" class="panel reveal" aria-labelledby="status-title">
+    <div class="section-head">
+      <h2 id="status-title">Status</h2>
+      <p>Where things stand</p>
+    </div>
     <p class="badge">IN DEVELOPMENT</p>
-    <p>No release date has been set yet. When there is news on Project 2027, the Updates section above is where it lands first.</p>
+    <div class="status-grid">
+      <div class="status-item">
+        <p class="label">STAGE</p>
+        <p class="value">In development</p>
+      </div>
+      <div class="status-item">
+        <p class="label">RELEASE DATE</p>
+        <p class="value">To be announced</p>
+      </div>
+      <div class="status-item">
+        <p class="label">NEWS</p>
+        <p class="value">This page, first</p>
+      </div>
+    </div>
+    <p class="fineprint">No release date has been set. When there is news on Project 2027, the Updates section above is where it lands first. Everything shown is work in progress and may change.</p>
   </section>
 
-  <section id="projects" class="panel reveal">
-    <h2>Projects</h2>
+  <section id="roadmap" class="panel reveal" aria-labelledby="roadmap-title">
+    <div class="section-head">
+      <h2 id="roadmap-title">The road ahead</h2>
+      <p>No dates, just direction</p>
+    </div>
+    <ol class="roadmap">
+      <li class="milestone done">
+        <span class="marker" aria-hidden="true">✓</span>
+        <p class="step-label">DONE</p>
+        <h3>Teaser site live</h3>
+        <p>A home for the first look and every update that follows.</p>
+      </li>
+      <li class="milestone now">
+        <span class="marker" aria-hidden="true">●</span>
+        <p class="step-label">NOW</p>
+        <h3>Development</h3>
+        <p>Building the next voyage. Progress surfaces in the updates feed.</p>
+      </li>
+      <li class="milestone">
+        <span class="marker" aria-hidden="true">○</span>
+        <p class="step-label">LATER</p>
+        <h3>More reveals</h3>
+        <p>New teasers when they are ready. No fixed schedule.</p>
+      </li>
+      <li class="milestone">
+        <span class="marker" aria-hidden="true">○</span>
+        <p class="step-label">TBA</p>
+        <h3>Release</h3>
+        <p>A date will be announced here when there is one to share.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="projects" class="panel reveal" aria-labelledby="projects-title">
+    <div class="section-head">
+      <h2 id="projects-title">Projects</h2>
+      <p>More from the studio</p>
+    </div>
     <div class="cards">
       <a class="card" href="https://github.com/Zephplays134/tableboard-ai">
-        <h3>tableboard-ai</h3>
+        <p class="card-label">CHATBOT</p>
+        <h3>tableboard-ai <span class="arrow" aria-hidden="true">↗</span></h3>
         <p>A free, keyless, unlimited AI chatbot built in HTML, CSS and JS.</p>
       </a>
       <a class="card" href="https://github.com/Zephplays134">
-        <h3>GitHub</h3>
+        <p class="card-label">OPEN SOURCE</p>
+        <h3>GitHub <span class="arrow" aria-hidden="true">↗</span></h3>
         <p>Every Tableboard Studios project lives on @Zephplays134.</p>
       </a>
       <div class="card static">
+        <p class="card-label">YOU ARE HERE</p>
         <h3>Project 2027</h3>
         <p>This page. The teaser home for the next one.</p>
       </div>
@@ -96,7 +175,8 @@
 </main>
 
 <footer>
-  © 2026 Tableboard Studios · Developers of Cruise Ship Simulator · <a href="https://github.com/Zephplays134/robloxtableboardstudiosproject2027">This repo on GitHub</a>
+  <p>© <span id="year">2026</span> Tableboard Studios · Developers of Cruise Ship Simulator</p>
+  <p class="footer-links"><a href="https://github.com/Zephplays134/robloxtableboardstudiosproject2027">This repo on GitHub</a> · <a href="#top">Back to top ↑</a></p>
 </footer>
 
 <script src="script.js"></script>

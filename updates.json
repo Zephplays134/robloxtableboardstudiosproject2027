@@ -2,6 +2,11 @@
   "updates": [
     {
       "date": "2026-12-06",
+      "tag": "SITE",
+      "text": "The teaser page has been refreshed: a new development roadmap, a clearer status panel, mobile-friendly navigation and accessibility improvements. Same rule as always: update news lands here first."
+    },
+    {
+      "date": "2026-12-06",
       "tag": "TEASER",
       "text": "The Project 2027 teaser page is live. Development is underway. No release date yet, release news lands here first."
     }

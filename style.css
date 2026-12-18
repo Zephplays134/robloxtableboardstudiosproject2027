@@ -20,3 +20,5 @@ footer{position:relative;z-index:2;text-align:center;color:var(--muted);font-siz
 .verdict-result{border:1px solid var(--line);border-radius:15px;padding:22px;background:linear-gradient(135deg,#0b2c43,#061827)}
 .verdict-result .answer{font-size:30px}.verdict-result h3{font-size:20px;margin:8px 0}.verdict-result p{color:var(--muted);font-size:14px;max-width:760px}
 @media(max-width:700px){.verdict-btn{width:100%;text-align:left}}
+
+.copy-status{display:inline-block;margin-left:12px;color:#8ce0b2;font-size:12px}.freshness-note{margin-top:14px;color:var(--muted);font-size:12px}.freshness-note strong{color:var(--ink)}

@@ -1,36 +1,62 @@
-// Reveal panels as they scroll into view
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("shown");
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.15 });
-
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-// Auto-updating news feed: entries come from updates.json in this repo.
-// Push a new entry there and every visitor sees it on their next load.
-async function loadUpdates() {
-  const list = document.getElementById("updates-list");
-  try {
-    const res = await fetch("updates.json", { cache: "no-store" });
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
-    const items = (data.updates || []).slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    if (!items.length) {
-      list.innerHTML = '<p class="muted">No updates yet. Teasers and release news land here first.</p>';
-      return;
-    }
-    list.innerHTML = items.map((u) => {
-      const d = new Date(u.date + "T12:00:00");
-      const when = isNaN(d) ? (u.date || "") : d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-      return `<div class="update"><span class="when">${when}</span><span class="body">${u.tag ? `<span class="tag">${u.tag}</span>` : ""}${u.text}</span></div>`;
-    }).join("");
-  } catch (e) {
-    list.innerHTML = "<p class='muted'>Updates load from this repo's updates.json. Open this page from its web address to see them.</p>";
-  }
+// Accessible scroll reveal with a reduced-motion fallback.
+const revealItems = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("shown");
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealItems.forEach((item) => observer.observe(item));
+} else {
+  revealItems.forEach((item) => item.classList.add("shown"));
 }
 
+// Render the repository-maintained update feed as text, not injected HTML.
+async function loadUpdates() {
+  const list = document.getElementById("updates-list");
+  if (!list) return;
+  try {
+    const response = await fetch("updates.json", { cache: "no-store" });
+    if (!response.ok) throw new Error("Update feed unavailable");
+    const data = await response.json();
+    const entries = Array.isArray(data.updates) ? data.updates.slice() : [];
+    entries.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    list.replaceChildren();
+    if (!entries.length) {
+      const empty = document.createElement("p");
+      empty.className = "muted";
+      empty.textContent = "No tracker updates have been added yet.";
+      list.append(empty);
+      return;
+    }
+    entries.forEach((entry) => {
+      const row = document.createElement("article");
+      row.className = "update";
+      const date = document.createElement("time");
+      date.className = "when";
+      date.textContent = entry.date || "Undated";
+      if (entry.date) date.dateTime = entry.date;
+      const body = document.createElement("p");
+      body.className = "body";
+      if (entry.tag) {
+        const tag = document.createElement("span");
+        tag.className = "tag";
+        tag.textContent = entry.tag;
+        body.append(tag);
+      }
+      body.append(document.createTextNode(String(entry.text || "")));
+      row.append(date, body);
+      list.append(row);
+    });
+  } catch {
+    list.replaceChildren();
+    const message = document.createElement("p");
+    message.className = "muted";
+    message.textContent = "The update feed could not be loaded. Open the deployed page over HTTPS, or check updates.json in the repository.";
+    list.append(message);
+  }
+}
 loadUpdates();

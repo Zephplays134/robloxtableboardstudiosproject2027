@@ -85,3 +85,19 @@ verdictButtons.forEach((button)=>button.addEventListener("click",()=>{
   other.setAttribute("aria-pressed",String(selected));
  });
 }));
+
+// Copy a concise, carefully qualified answer for sharing.
+const copyButton=document.getElementById("copy-verdict");
+const copyStatus=document.getElementById("copy-status");
+if(copyButton&&copyStatus){
+ copyButton.addEventListener("click",async()=>{
+  const answer="YES — Project 2027 is publicly listed in a Tableboard Studios group listing as 'To be announced'. However, that listing alone does not confirm active development right now, a release month, or cruise-ship gameplay. Check official Tableboard Studios announcements for updates.";
+  try{
+   if(!navigator.clipboard||!window.isSecureContext)throw new Error("Clipboard unavailable");
+   await navigator.clipboard.writeText(answer);
+   copyStatus.textContent="Answer copied.";
+  }catch{
+   copyStatus.textContent="Copy is unavailable in this browser. Select and copy the answer above.";
+  }
+ });
+}

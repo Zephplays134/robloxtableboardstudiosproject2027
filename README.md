@@ -2,7 +2,7 @@
 
 A community-maintained, evidence-led tracker for the Project 2027 listing associated with the developers of Cruise Ship Simulator.
 
-**Current result: YES — listed.** A public Tableboard Studios group listing includes “Project 2027 (2027) — To be announced”. This is evidence that the project is listed, not proof of a release month, active development schedule, or confirmed cruise-ship gameplay.
+**Current result: YES — publicly listed.** A public Tableboard Studios group listing includes “Project 2027 (2027) — To be announced”. The careful answer to “are they making it?” is that the project is publicly listed, but that listing alone does **not** independently verify that active development is happening right now. It also does not prove a release month or confirmed cruise-ship gameplay.
 
 > This is a fan-made tracker. It is not an official Tableboard Studios or Roblox website.
 
@@ -21,7 +21,7 @@ A community-maintained, evidence-led tracker for the Project 2027 listing associ
 3. Add a dated item to the `updates` array in `updates.json`.
 4. Commit and push. The page loads the feed on each visit.
 
-Do not label rumors as confirmed. Keep release month, features, pricing, and development progress as unknown until directly supported by developer announcements or an official project page.
+Do not label rumors as confirmed. Keep current active-development status, release month, features, pricing, and gameplay as unverified until directly supported by a developer announcement or an official project page.
 
 ## Run locally
 

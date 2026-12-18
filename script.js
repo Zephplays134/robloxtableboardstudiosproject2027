@@ -60,3 +60,28 @@ async function loadUpdates() {
   }
 }
 loadUpdates();
+
+// Evidence-led YES / NO question switcher.
+const verdicts = {
+ listed:{label:"YES",title:"Project 2027 is publicly listed.",copy:"A public listing associated with Tableboard Studios shows Project 2027 as “To be announced”. This supports YES for the listing question only.",yes:true},
+ active:{label:"NOT CONFIRMED",title:"Active development is not independently verified.",copy:"The public listing does not prove that developers are actively working on the project right now. A direct, current developer statement would be needed.",yes:false},
+ month:{label:"NO VERIFIED MONTH",title:"A release month is not confirmed in this tracker.",copy:"The listing labels the project 2027, but it does not provide a verified month or exact launch date. Do not treat a guessed month as official.",yes:false},
+ cruise:{label:"NOT CONFIRMED",title:"Cruise-ship gameplay is not confirmed by the listing.",copy:"Tableboard Studios is associated with Cruise Ship Simulator, but that alone does not prove Project 2027 will be a cruise-ship game. Wait for a direct project announcement.",yes:false}
+};
+const verdictButtons=document.querySelectorAll("[data-question]");
+const verdictLabel=document.getElementById("verdict-label");
+const verdictTitle=document.getElementById("verdict-title");
+const verdictCopy=document.getElementById("verdict-copy");
+verdictButtons.forEach((button)=>button.addEventListener("click",()=>{
+ const item=verdicts[button.dataset.question];
+ if(!item||!verdictLabel||!verdictTitle||!verdictCopy)return;
+ verdictLabel.textContent=item.label;
+ verdictLabel.classList.toggle("yes",item.yes);
+ verdictTitle.textContent=item.title;
+ verdictCopy.textContent=item.copy;
+ verdictButtons.forEach((other)=>{
+  const selected=other===button;
+  other.classList.toggle("active",selected);
+  other.setAttribute("aria-pressed",String(selected));
+ });
+}));

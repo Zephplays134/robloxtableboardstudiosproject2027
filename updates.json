@@ -2,6 +2,11 @@
   "updates": [
     {
       "date": "2026-12-17",
+      "tag": "INTERACTIVE VERDICT CHECKER",
+      "text": "Added a question-by-question YES / NO checker. It clearly separates public listing from active development, release month, and cruise-ship gameplay, which remain unconfirmed."
+    },
+    {
+      "date": "2026-12-17",
       "tag": "HONEST STATUS CLARIFICATION",
       "text": "YES — Project 2027 is publicly listed by Tableboard Studios as “To be announced”. The listing does not independently prove that active development is happening right now. Current development activity, release month, and cruise-ship gameplay remain unverified."
     },

@@ -45,3 +45,10 @@ The homepage includes a question switcher so visitors can distinguish:
 - **NOT CONFIRMED:** cruise-ship gameplay is not established by the listing.
 
 The checker is deliberately conservative. It does not scrape Roblox, claim live developer access, or convert rumors into facts. Review source links manually and update the page when primary evidence changes.
+
+## Latest reliability improvements
+
+- Added a concise copyable verdict that preserves the distinction between a public listing and verified active development.
+- Added an evidence-freshness note: the review date is manual, not a live feed of private developer activity.
+- Expanded the known/unknown panel to make source limitations explicit.
+- The site does not claim to have access to Tableboard Studios internal development information.

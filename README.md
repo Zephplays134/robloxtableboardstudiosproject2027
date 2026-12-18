@@ -34,3 +34,14 @@ Open `index.html` in a browser. For the JSON update feed, serve the folder throu
 - [Tableboard Studios Development Roblox group](https://www.roblox.com/groups/7714371/Tableboard-Studios-Development)
 
 Last tracker review: December 17, 2026.
+
+
+## Interactive verdict checker
+
+The homepage includes a question switcher so visitors can distinguish:
+- **YES:** Project 2027 is publicly listed.
+- **NOT CONFIRMED:** current active development is not independently verified by the listing.
+- **NO VERIFIED MONTH:** no release month is established by the evidence recorded here.
+- **NOT CONFIRMED:** cruise-ship gameplay is not established by the listing.
+
+The checker is deliberately conservative. It does not scrape Roblox, claim live developer access, or convert rumors into facts. Review source links manually and update the page when primary evidence changes.

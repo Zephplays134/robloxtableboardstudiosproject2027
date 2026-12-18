@@ -13,7 +13,7 @@
 <header>
   <a class="brand" href="#top">⚓ TABLEBOARD PROJECT TRACKER</a>
   <nav aria-label="Main navigation">
-    <a href="#status">Status</a><a href="#evidence">Evidence</a><a href="#known">Details</a><a href="#updates">Updates</a>
+    <a href="#status">Status</a><a href="#evidence">Evidence</a><a href="#known">Details</a><a href="#verdict-lab">YES / NO lab</a><a href="#updates">Updates</a>
   </nav>
 </header>
 <main id="top">
@@ -81,6 +81,25 @@
       <article><span class="fact-status unknown">UNKNOWN</span><h3>Ships and gameplay</h3><p>No confirmed ship roster, classes, regions, or gameplay systems are recorded here.</p></article>
       <article><span class="fact-status unknown">UNKNOWN</span><h3>Platforms and price</h3><p>Availability, platform support, and pricing have not been verified.</p></article>
     </div>
+  </section>
+
+
+  <section id="verdict-lab" class="panel reveal">
+    <p class="eyebrow">INTERACTIVE VERDICT CHECKER</p>
+    <h2>Ask the exact question</h2>
+    <p class="muted">The answer changes depending on what “making Project 2027” means. Choose a question to see the evidence-based answer.</p>
+    <div class="verdict-controls" role="group" aria-label="Choose a Project 2027 question">
+      <button class="verdict-btn active" type="button" data-question="listed" aria-pressed="true">Is it publicly listed?</button>
+      <button class="verdict-btn" type="button" data-question="active" aria-pressed="false">Is active development confirmed?</button>
+      <button class="verdict-btn" type="button" data-question="month" aria-pressed="false">Is a release month known?</button>
+      <button class="verdict-btn" type="button" data-question="cruise" aria-pressed="false">Are cruise ships confirmed?</button>
+    </div>
+    <div class="verdict-result" aria-live="polite" aria-atomic="true">
+      <span id="verdict-label" class="answer yes">YES</span>
+      <h3 id="verdict-title">Project 2027 is publicly listed.</h3>
+      <p id="verdict-copy">A public listing associated with Tableboard Studios shows Project 2027 as “To be announced”. That supports YES for the listing question only.</p>
+    </div>
+    <p class="note">This checker does not guess. “Unknown” means the sources recorded here do not establish the answer.</p>
   </section>
 
   <section id="updates" class="panel reveal">

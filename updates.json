@@ -1,9 +1,14 @@
 {
   "updates": [
     {
-      "date": "2026-12-06",
-      "tag": "TEASER",
-      "text": "The Project 2027 teaser page is live. Development is underway. No release date yet, release news lands here first."
+      "date": "2026-12-17",
+      "tag": "STATUS CHECK",
+      "text": "Project 2027 is listed in a public Tableboard Studios group listing as “To be announced”. This supports a YES for listed; it does not confirm a release month, active development schedule, or gameplay features."
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "TRACKER UPGRADE",
+      "text": "The page now separates listed information from unconfirmed details and links to the Roblox groups and public listing used for checking."
     }
   ]
 }

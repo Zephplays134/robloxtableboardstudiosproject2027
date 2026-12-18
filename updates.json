@@ -2,6 +2,11 @@
   "updates": [
     {
       "date": "2026-12-17",
+      "tag": "EVIDENCE & VERDICT UPGRADE",
+      "text": "Added a shareable, carefully qualified YES answer, a manual evidence-freshness note, and clearer source-limitations information. The tracker does not claim live access to private development activity."
+    },
+    {
+      "date": "2026-12-17",
       "tag": "INTERACTIVE VERDICT CHECKER",
       "text": "Added a question-by-question YES / NO checker. It clearly separates public listing from active development, release month, and cruise-ship gameplay, which remain unconfirmed."
     },
